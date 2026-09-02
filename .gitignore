@@ -1,0 +1,31 @@
+# IDE stuff
+.idea
+.vscode/
+
+# build / test / release stuff
+build/
+dist/
+bsapi.egg-info/
+.eggs/
+.pytest_cache/
+
+# python stuff
+*.pyc
+*.log
+__pycache__/
+
+# virtual environments
+.venv
+venv/
+env/
+ENV/
+
+# coverage reports
+htmlcov/
+.coverage
+coverage.xml
+
+# dumdrum stuff
+
+samples/
+config.yaml

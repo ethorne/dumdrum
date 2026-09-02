@@ -1,0 +1,26 @@
+[project]
+name = "dumdrum"
+version = "1.0.0"
+description = "a dum lil drum machine"
+authors = [
+  { name = "Erik Thorne", email = "erik.j.thorne@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "JACK-Client==0.5.5",
+  "numpy==2.4.6",
+  "PyYAML==6.0.3",
+  "soundfile==0.14.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/ethorne/dumdrum"
+
+[project.scripts]
+dumdrum = "dumdrum:main"
+
+[build-system]
+requires = ["uv_build >= 0.12.5, <0.13.0"]
+build-backend = "uv_build"
+

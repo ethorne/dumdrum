@@ -1,0 +1,43 @@
+# the directory where all the samples are located
+# the `samples` dir is gitignore'd, if you want to put your own samples there
+sample_base_dir: "default-samples"
+
+# run `jack_lsp -A` to find out what you need here
+# it should match system:midi_capture_N (pisound), not pisound-ctl
+midi_source: "system:midi_capture_2"
+
+# 0 indexed, so this is really channel 10
+midi_channel: 9
+
+# where the JACK client outputs audio to
+audio_dest: "system:playback"
+
+# name of the JACK client
+client_name: "dumdrum"
+
+# the drum machine to use this must
+#   1. be a valid key in drum_machines and
+#   2. be a valid folder under sample_base_dir
+active_drum_machine: "default"
+
+# drum machine name -> MIDI note number -> sample filename
+drum_machines:
+  "default":
+    base_dir: "default"
+    notes:
+      "35": "Bass Drum.wav"
+      "36": "Rim Shot.wav"
+      "37": "Snare Drum.wav"
+      "38": "Hand Clap.wav"
+      "39": "Low Conga.wav"
+      "40": "Mid Conga.wav"
+      "41": "Closed Hi Hat.wav"
+      "42": "Hi Conga.wav"
+      "43": "Low Tom.wav"
+      "44": "Mid Tom.wav"
+      "45": "Open Hi Hat.wav"
+      "46": "Hi Tom.wav"
+      "47": "Maracas.wav"
+      "48": "Cymbal.wav"
+      "49": "Cow Bell.wav"
+      "50": "Claves.wav"

@@ -10,10 +10,15 @@ and get any kind of drum sounds I want from it.
 ## how to use
 
 You'll need to populate your config first. Read the [next
-section](#samples-and-configuration) for that.
+section](#samples-and-configuration) for that. If you don't like reading, you
+can just do this:
 
-Once you have the samples loaded, and your config dialed in, do this (from repo
-root):
+```bash
+cp config-template.yaml config.yaml
+```
+
+Once you have your config dialed and the samples loaded, and your config dialed
+in, do this (from repo root):
 
 ```bash
 pip install -e . --break-system-packages
@@ -27,6 +32,8 @@ Then, from the same directory, invoke it with:
 ```bash
 python -m dumdrum
 ```
+
+If you got all your ins and outs dialed, you should hear sound!
 
 ## samples and configuration
 

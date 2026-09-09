@@ -17,8 +17,8 @@ can just do this:
 cp config-template.yaml config.yaml
 ```
 
-Once you have your config dialed and the samples loaded, and your config dialed
-in, do this (from repo root):
+Once you have your config dialed and the samples loaded, do this (from repo
+root):
 
 ```bash
 pip install -e . --break-system-packages
@@ -72,7 +72,7 @@ kit](https://github.com/Boochi44/free-drum-samples).
 
 If you have ableton, you can follow the next sections to get drum samples.
 
-### getting drum samples from Ableton
+#### getting drum samples from Ableton
 
 1. open Ableton and make a new project
 1. load the kit you want into a drum rack

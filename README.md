@@ -77,8 +77,9 @@ If you have ableton, you can follow the next sections to get drum samples.
 1. open Ableton and make a new project
 1. load the kit you want into a drum rack
 3. collect all the samples into one folder
-    - go to _File > Manage Files > Collect All and Save_
+    - go to _File > Collect All and Save_
       - might be under _Manage Project_ depending on your Ableton version
+    - make sure you tick all the boxes!
     - this will copy every sample the kit actually uses into a local
       `Samples/Imported` folder next to your Ableton project.
 4. find the files in the project folder
